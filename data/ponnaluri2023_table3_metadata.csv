@@ -1,0 +1,25 @@
+participant_id,time_integration,turbulence_model,hemolysis_model,mesh_topology,num_cells_M,num_nodes_M,y_plus_str,reported_fHb,reported_RIH1,reported_RIH2
+P1,Steady,k-omega SST,L power law,tet,2.2,0.42,,True,True,False
+P2,Transient,Realizable k-e,E power law,poly,11.1,,0.5-1.4,True,False,True
+P3s,Steady,k-omega SST,E power law,tet,18.5,7.0,1.3-2.0,True,False,True
+P3t,Transient,k-omega SST,None,tet,18.5,7.0,1.3-2.0,False,False,False
+P4,Steady,Spalart-Allmaras,Strain-based,tet,10.9,1.9,2.0,True,False,True
+P5,Steady,k-omega SST,Unspecified power law,tet,8.0,2.9,0.5-0.6,False,False,True
+P6,Steady,k-omega SST,None,tet,8.7,2.5,1.5-2.2,False,False,False
+P7,Transient,RNG k-e,None,hex,10.1,10.5,,False,False,False
+P8,Steady,Realizable k-e,None,tet,10.7,3.7,0.9-1.4,False,False,False
+P9,Transient,Standard k-e,None,hex,1.6,1.5,1.3-1.9,False,False,False
+P10,Transient,Rij-e SSG,None,tet,76.5,12.1,,False,False,False
+P11,Transient,k-omega SST,L power law,hex,19.1,18.9,1.9-2.6,True,True,False
+P12,Transient,Standard k-e,None,hex,0.53,,9.9-13.6,False,False,False
+P13,Steady,k-omega SST,None,poly,3.4,11.8,1.5,False,False,False
+P14,Steady,k-omega SST,E power law,tet,11.6,3.1,0.9-1.3,False,False,True
+P15,Steady,k-omega SST,None,tet,8.2,2.4,1.5-2.1,False,False,False
+P16,Steady,Standard k-e,None,tet,4.1,1.0,4.5-6.0,False,False,False
+P17,Steady,k-omega SST,None,tet,5.7,2.0,0.05-3.1,False,False,False
+P18,Steady,Realizable k-e,None,poly,2.7,,1.0-1.8,False,False,False
+P19,Transient,Spalart-Allmaras,None,tet,15.7,2.8,0.6-0.8,False,False,False
+P20,Transient,k-omega SST,None,tet,2.2,0.68,2.3-3.1,False,False,False
+P21,Steady,k-omega SST,None,tet,10.8,2.6,0.8-1.6,False,False,False
+P22,Transient,k-omega SST,None,tet,5.7,2.0,0.05-3.1,False,False,False
+P23,Steady,Unknown,E power law,poly,11.1,,0.4-0.6,True,True,False

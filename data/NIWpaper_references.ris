@@ -1,0 +1,694 @@
+TY  - JOUR
+TI  - Large‐Eddy Simulation of the FDA Benchmark Blood Pump: Validation Against Experiments and Implications for Turbulent Flow Mechanisms
+AU  - Huang, Xuanming
+AU  - Ding, Chi
+AU  - Sun, Yujie
+AU  - Huang, Shi‐Di
+AU  - Cioncolini, Andrea
+AU  - Padovani, Damiano
+AU  - Ju, Liu
+PY  - 2026
+JO  - Artificial Organs
+VL  - 50
+IS  - 10
+SP  - 1346
+EP  - 1359
+DO  - 10.1111/aor.70190
+UR  - https://arxiv.org/pdf/2604.15869
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - A Practical Computational Hemolysis Model Incorporating Biophysical Properties of the Red Blood Cell Membrane
+AU  - Dirkes, Nico
+AU  - Behr, Marek
+PY  - 2026
+JO  - arXiv
+DO  - 10.48550/arxiv.2601.19994
+UR  - https://arxiv.org/pdf/2601.19994
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - An Overview of the ASME V&V 40-2018 Standard
+AU  - Horner, Marc
+PY  - 2026
+JO  - Springer eBooks
+SP  - 75
+EP  - 90
+DO  - 10.1007/978-3-032-09180-2_5
+UR  - https://link.springer.com/content/pdf/10.1007/978-3-032-09180-2_5.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Comparative Evaluation of Power-Law and Viscoelastic Hemolysis Models in the FDA Nozzle Benchmark Geometry
+AU  - Girelli, Alberto
+AU  - Giantesio, Giulia
+AU  - Sequeira, Adélia
+AU  - Bodnár, Tomáš
+PY  - 2026
+JO  - Cardiovascular Engineering and Technology
+VL  - 17
+IS  - 6
+SP  - 792
+EP  - 806
+DO  - 10.1007/s13239-026-00862-w
+UR  - https://link.springer.com/content/pdf/10.1007/s13239-026-00862-w.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Robust optimization and stochastic simulation of a centrifugal blood pump under uncertain conditions
+AU  - Karimi, Mohamad Sadeq
+AU  - Mohammadi, Ramin
+AU  - Alihosseini, Mohammad
+PY  - 2026
+JO  - Scientific Reports
+VL  - 16
+IS  - 1
+SP  - 32411
+DO  - 10.1038/s41598-026-61510-w
+UR  - https://www.nature.com/articles/s41598-026-61510-w.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Comparative study of turbulence models for hemolysis prediction and hydraulic performance in centrifugal blood pumps
+AU  - Song, Jaehyeon
+AU  - Akhtar, Shehnaz
+AU  - Lee, Kwan Yong
+AU  - Lee, Sang-Wook
+PY  - 2026
+JO  - Clinical Biomechanics
+VL  - 140
+SP  - 106970
+EP  - 106970
+DO  - 10.1016/j.clinbiomech.2026.106970
+UR  - https://doi.org/10.1016/j.clinbiomech.2026.106970
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Establishing the Credibility of Computational Models of Blood Pumps Through Verification, Validation, and Uncertainty Quantification
+AU  - Goodin, Mark S.
+AU  - Taskin, M. Ertan
+PY  - 2026
+JO  - Springer eBooks
+SP  - 473
+EP  - 498
+DO  - 10.1007/978-3-032-09180-2_18
+UR  - https://link.springer.com/content/pdf/10.1007/978-3-032-09180-2_18.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Comparative CFD analysis of flow direction in the FDA benchmark nozzle
+AU  - Avcı, Mesude
+AU  - Koca, Seda Kök
+PY  - 2026
+JO  - Journal of Engineering Research
+VL  - 14
+IS  - 1
+SP  - 34
+EP  - 41
+DO  - 10.1016/j.jer.2026.01.006
+UR  - https://www.sciencedirect.com/science/article/pii/S2307187726000064/pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Experimental Investigation of the Applicability of the Stress‐Based and Strain‐Based Hemolysis Models for Short‐Term Stress Peaks Typical for Rotary Blood Pumps
+AU  - Lommel, Michael
+AU  - Froese, Vera
+AU  - Wolff, Henri
+AU  - Dirkes, Nico
+AU  - Vellguth, Katharina
+AU  - Behr, Marek
+AU  - Kertzscher, Ulrich
+PY  - 2025
+JO  - Artificial Organs
+VL  - 49
+IS  - 7
+SP  - 1108
+EP  - 1118
+DO  - 10.1111/aor.15002
+UR  - https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/aor.15002
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Toward Uncertainty‐Aware Hemolysis Modeling: A Universal Approach to Address Experimental Variance
+AU  - Blum, Christopher
+AU  - Steinseifer, Ulrich
+AU  - Neidlin, Michael
+PY  - 2025
+JO  - International Journal for Numerical Methods in Biomedical Engineering
+VL  - 41
+IS  - 5
+SP  - e70040
+EP  - e70040
+DO  - 10.1002/cnm.70040
+UR  - https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnm.70040
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Quantifying Experimental Variability in Shear-Induced Hemolysis to Support Uncertainty-Aware Hemolysis Models
+AU  - Blum, Christopher
+AU  - Mous, Markus
+AU  - Steinseifer, Ulrich
+AU  - Clauser, Johanna C.
+AU  - Neidlin, Michael
+PY  - 2025
+JO  - Annals of Biomedical Engineering
+VL  - 53
+IS  - 10
+SP  - 2551
+EP  - 2561
+DO  - 10.1007/s10439-025-03786-z
+UR  - https://link.springer.com/content/pdf/10.1007/s10439-025-03786-z.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Optimized FDA Blood Pump: A Case Study in System-Level Customized Ventricular Assist Device Designs
+AU  - Yıldırım, Canberk
+AU  - Uçak, Kağan
+AU  - Madayen, Ali
+AU  - Gölcez, Tansu
+AU  - Ertürk, Hakan
+AU  - Baran, Özgür Uğraş
+AU  - Pekkan, Kerem
+PY  - 2025
+JO  - Annals of Biomedical Engineering
+VL  - 53
+IS  - 11
+SP  - 2828
+EP  - 2844
+DO  - 10.1007/s10439-025-03834-8
+UR  - https://link.springer.com/content/pdf/10.1007/s10439-025-03834-8.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - CFD-Based Extensional Stress and Hemolysis Risk Evaluation in the U.S. Food and Drug Administration (FDA) Benchmark Nozzle Configurations
+AU  - Avcı, Mesude
+PY  - 2025
+JO  - Fluids
+VL  - 10
+IS  - 9
+SP  - 224
+DO  - 10.3390/fluids10090224
+UR  - https://www.mdpi.com/2311-5521/10/9/224/pdf?version=1756283563
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Experimental Validation of Large Eddy Simulation as a Benchmark for Reynolds-Averaged Navier-Stokes Flow Modeling in a Magnetically Levitated Blood Pump
+AU  - Abeken, Jonas
+AU  - Gülan, Utku
+AU  - Petersdorff-Campen, Kai von
+AU  - Charitatos, Vasileios
+AU  - Daners, Marianne Schmid
+AU  - Meboldt, Mirko
+AU  - Holzner, Markus
+AU  - Zélicourt, Diane de
+AU  - Kurtcuoglu, Vartan
+PY  - 2025
+JO  - Annals of Biomedical Engineering
+VL  - 54
+IS  - 3
+SP  - 719
+EP  - 736
+DO  - 10.1007/s10439-025-03846-4
+UR  - https://link.springer.com/content/pdf/10.1007/s10439-025-03846-4.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Optimization of a centrifugal blood pump designed using an industrial method through experimental and numerical study
+AU  - Yazdanpanh-Ardakani, Kohyar
+AU  - Niroomand-Oscuii, Hanieh
+AU  - Kanan, Reza Sahebi-Kuzeh
+AU  - Shokri, Nasim
+PY  - 2024
+JO  - Scientific Reports
+VL  - 14
+IS  - 1
+SP  - 7443
+EP  - 7443
+DO  - 10.1038/s41598-024-57019-9
+UR  - https://www.nature.com/articles/s41598-024-57019-9.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Computational fluid dynamics simulating of the FDA benchmark blood pump with different coefficient sets and scaler shear stress models used in the power-law hemolysis model
+AU  - Önder, Ahmet
+AU  - İncebay, Ömer
+AU  - Yapıcı, Rafet
+PY  - 2024
+JO  - Journal of Artificial Organs
+VL  - 28
+IS  - 2
+SP  - 184
+EP  - 191
+DO  - 10.1007/s10047-024-01468-6
+UR  - https://doi.org/10.1007/s10047-024-01468-6
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - FDA Benchmark Medical Device Flow Models for CFD Validation
+AU  - Malinauskas, Richard A.
+AU  - Hariharan, Prasanna
+AU  - Day, Steven W.
+AU  - Herbertson, Luke H.
+AU  - Büsen, Martin R.
+AU  - Steinseifer, Ulrich
+AU  - Aycock, Kenneth I.
+AU  - Good, Bryan C.
+AU  - Deutsch, Steven
+AU  - Manning, Keefe B.
+AU  - Craven, Brent A.
+PY  - 2024
+JO  - CRC Press eBooks
+SP  - 317
+EP  - 327
+DO  - 10.1201/9781003543480-48
+UR  - https://doi.org/10.1201/9781003543480-48
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Optimization of a Screw Centrifugal Blood Pump Based on Random Forest and Multi-Objective Gray Wolf Optimization Algorithm
+AU  - Jing, Teng
+AU  - Sun, Haoran
+AU  - Cheng, Jianan
+AU  - Zhou, Ling Hui
+PY  - 2023
+JO  - Micromachines
+VL  - 14
+IS  - 2
+SP  - 406
+DO  - 10.3390/mi14020406
+UR  - https://www.mdpi.com/2072-666X/14/2/406/pdf?version=1676902125
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Influence of Inlet Boundary Conditions on the Prediction of Flow Field and Hemolysis in Blood Pumps Using Large-Eddy Simulation
+AU  - Xiang, Wenjing
+AU  - Huo, Jia‐Dong
+AU  - Wu, Wei‐Tao
+AU  - Wu, Peng
+PY  - 2023
+JO  - Bioengineering
+VL  - 10
+IS  - 2
+SP  - 274
+DO  - 10.3390/bioengineering10020274
+UR  - https://www.mdpi.com/2306-5354/10/2/274/pdf?version=1676889776
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Resistance valves in circulatory loops have a significant impact on in vitro evaluation of blood damage caused by blood pumps: a computational study
+AU  - Wu, Peng
+AU  - Bai, Yuqiao
+AU  - Du, Guanting
+AU  - Zhang, Liudi
+AU  - Zhao, Xiangyu
+PY  - 2023
+JO  - Frontiers in Physiology
+VL  - 14
+SP  - 1287207
+EP  - 1287207
+DO  - 10.3389/fphys.2023.1287207
+UR  - https://www.frontiersin.org/articles/10.3389/fphys.2023.1287207/pdf?isPublishedV2=False
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Investigation of turbulent flow field in maglev centrifugal blood pumps of CH-VAD and Heartmate III using large-eddy simulation
+AU  - Wu, Peng
+AU  - Xiang, Wenjing
+AU  - Zhang, Kejia
+AU  - Du, Guanting
+PY  - 2023
+JO  - Research Square
+DO  - 10.21203/rs.3.rs-3705271/v1
+UR  - https://www.researchsquare.com/article/rs-3705271/latest.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Results of the Interlaboratory Computational Fluid Dynamics Study of the FDA Benchmark Blood Pump
+AU  - Ponnaluri, Sailahari V.
+AU  - Hariharan, Prasanna
+AU  - Herbertson, Luke H.
+AU  - Manning, Keefe B.
+AU  - Malinauskas, Richard A.
+AU  - Craven, Brent A.
+PY  - 2022
+JO  - Annals of Biomedical Engineering
+VL  - 51
+IS  - 1
+SP  - 253
+EP  - 269
+DO  - 10.1007/s10439-022-03105-w
+UR  - https://doi.org/10.1007/s10439-022-03105-w
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Examining the universality of the hemolysis power law model from simulations of the FDA nozzle using calibrated model coefficients
+AU  - Mantegazza, Alberto
+AU  - Tobin, Nicolas A.
+AU  - Manning, Keefe B.
+AU  - Craven, Brent A.
+PY  - 2022
+JO  - Biomechanics and Modeling in Mechanobiology
+VL  - 22
+IS  - 2
+SP  - 433
+EP  - 451
+DO  - 10.1007/s10237-022-01655-5
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC10101913/pdf/nihms-1875844.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Probabilistic CFD analysis on the flow field and performance of the FDA centrifugal blood pump
+AU  - Mohammadi, Ramin
+AU  - Karimi, Mohamad Sadeq
+AU  - Raisee, Mehrdad
+AU  - Sharbatdar, Mahkame
+PY  - 2022
+JO  - Applied Mathematical Modelling
+VL  - 109
+SP  - 555
+EP  - 577
+DO  - 10.1016/j.apm.2022.05.016
+UR  - https://doi.org/10.1016/j.apm.2022.05.016
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Flow simulation-based particle swarm optimization for developing improved hemolysis models
+AU  - Torner, Benjamin
+AU  - Frank, D.
+AU  - Grundmann, Sven
+AU  - Wurm, Frank–Hendrik
+PY  - 2022
+JO  - Biomechanics and Modeling in Mechanobiology
+VL  - 22
+IS  - 2
+SP  - 401
+EP  - 416
+DO  - 10.1007/s10237-022-01653-7
+UR  - https://link.springer.com/content/pdf/10.1007/s10237-022-01653-7.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Comparison of Interlaboratory CFD Simulations of the FDA Benchmark Blood Pump Model
+AU  - Ponnaluri, Sailahari V.
+AU  - Hariharan, Prasanna
+AU  - Herbertson, Luke H.
+AU  - Malinauskas, Richard A.
+AU  - Manning, Keefe B.
+AU  - Craven, Brent A.
+PY  - 2022
+JO  - ASAIO Journal
+VL  - 68
+IS  - Supplement 2
+SP  - 14
+EP  - 14
+DO  - 10.1097/01.mat.0000840776.68172.99
+UR  - https://doi.org/10.1097/01.mat.0000840776.68172.99
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Hemolysis at low blood flow rates: in-vitro and in-silico evaluation of a centrifugal blood pump
+AU  - Schöps, Malte
+AU  - Groß‐Hardt, Sascha
+AU  - Schmitz‐Rode, Thomas
+AU  - Steinseifer, Ulrich
+AU  - Brodie, Daniel
+AU  - Clauser, Johanna C.
+AU  - Karagiannidis, Christian
+PY  - 2021
+JO  - Journal of Translational Medicine
+VL  - 19
+IS  - 1
+SP  - 2
+EP  - 2
+DO  - 10.1186/s12967-020-02599-z
+UR  - https://translational-medicine.biomedcentral.com/track/pdf/10.1186/s12967-020-02599-z
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Stochastic simulation of the FDA centrifugal blood pump benchmark
+AU  - Karimi, Mohamad Sadeq
+AU  - Razzaghi, Pooya
+AU  - Raisee, Mehrdad
+AU  - Hendrick, Patrick
+AU  - Nourbakhsh, Ahmad
+PY  - 2021
+JO  - Biomechanics and Modeling in Mechanobiology
+VL  - 20
+IS  - 5
+SP  - 1871
+EP  - 1887
+DO  - 10.1007/s10237-021-01482-0
+UR  - https://doi.org/10.1007/s10237-021-01482-0
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Numerical investigation of volute tongue design on hemodynamic characteristics and hemolysis of the centrifugal blood pump
+AU  - Aka, İbrahim Başar
+AU  - Öztürk, Çağlar
+AU  - Lazoğlu, İsmail
+PY  - 2021
+JO  - SN Applied Sciences
+VL  - 3
+IS  - 1
+SP  - 49
+DO  - 10.1007/s42452-021-04142-1
+UR  - https://link.springer.com/content/pdf/10.1007/s42452-021-04142-1.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Computational modeling of the Food and Drug Administration’s benchmark centrifugal blood pump
+AU  - Good, Bryan C.
+AU  - Manning, Keefe B.
+PY  - 2020
+JO  - Artificial Organs
+VL  - 44
+IS  - 7
+SP  - E263
+EP  - E276
+DO  - 10.1111/aor.13643
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC7308203/pdf/nihms-1069373.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Assessing Computational Model Credibility Using a Risk-Based Framework: Application to Hemolysis in Centrifugal Blood Pumps
+AU  - Morrison, Tina M.
+AU  - Hariharan, Prasanna
+AU  - Funkhouser, Chloe M.
+AU  - Afshari, Payman
+AU  - Goodin, Mark S.
+AU  - Horner, Marc
+PY  - 2019
+JO  - ASAIO Journal
+VL  - 65
+IS  - 4
+SP  - 349
+EP  - 360
+DO  - 10.1097/mat.0000000000000996
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC6493688/pdf/mat-65-349.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Modern discontinuous Galerkin methods for the simulation of transitional and turbulent flows in biomedical engineering: A comprehensive LES study of the FDA benchmark nozzle model
+AU  - Fehn, Niklas
+AU  - Wall, Wolfgang A.
+AU  - Kronbichler, Martin
+PY  - 2019
+JO  - International Journal for Numerical Methods in Biomedical Engineering
+VL  - 35
+IS  - 12
+SP  - e3228
+EP  - e3228
+DO  - 10.1002/cnm.3228
+UR  - https://arxiv.org/pdf/1811.06752
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - A Hybrid RANS-LES Computational Fluid Dynamics Simulation of an FDA Medical device benchmark
+AU  - Drešar, Primož
+AU  - Duhovnik, Jožef
+PY  - 2019
+JO  - Mechanika
+VL  - 25
+IS  - 4
+SP  - 291
+EP  - 298
+DO  - 10.5755/j01.mech.25.4.20105
+UR  - https://mechanika.ktu.lt/index.php/Mech/article/download/20105/12722
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Improving flow-induced hemolysis prediction models.
+AU  - Faghih, Mohammad Mohaghegh
+PY  - 2019
+JO  - ThinkIR: The University of Louisville's Institutional Repository (University of Louisville)
+DO  - 10.18297/etd/3284
+UR  - https://ir.library.louisville.edu/cgi/viewcontent.cgi?article=4466&context=etd
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Advancing Regulatory Science With Computational Modeling for Medical Devices at the FDA's Office of Science and Engineering Laboratories
+AU  - Morrison, Tina M.
+AU  - Pathmanathan, Pras
+AU  - Adwan, Mariam
+AU  - Margerrison, Edward
+PY  - 2018
+JO  - Frontiers in Medicine
+VL  - 5
+SP  - 241
+EP  - 241
+DO  - 10.3389/fmed.2018.00241
+UR  - https://www.frontiersin.org/articles/10.3389/fmed.2018.00241/pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - The FDA nozzle benchmark: “In theory there is no difference between theory and practice, but in practice there is”
+AU  - Bergersen, Aslak Wigdahl
+AU  - Mortensen, Mikael
+AU  - Valen‐Sendstad, Kristian
+PY  - 2018
+JO  - International Journal for Numerical Methods in Biomedical Engineering
+VL  - 35
+IS  - 1
+SP  - e3150
+EP  - e3150
+DO  - 10.1002/cnm.3150
+UR  - https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnm.3150
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - FDA Benchmark Medical Device Flow Models for CFD Validation
+AU  - Malinauskas, Richard A.
+AU  - Hariharan, Prasanna
+AU  - Day, Steven W.
+AU  - Herbertson, Luke H.
+AU  - Büsen, Martin R.
+AU  - Steinseifer, Ulrich
+AU  - Aycock, Kenneth I.
+AU  - Good, Bryan C.
+AU  - Deutsch, Steven
+AU  - Manning, Keefe B.
+AU  - Craven, Brent A.
+PY  - 2017
+JO  - ASAIO Journal
+VL  - 63
+IS  - 2
+SP  - 150
+EP  - 160
+DO  - 10.1097/mat.0000000000000499
+UR  - https://doi.org/10.1097/mat.0000000000000499
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - A Review of Hemolysis Prediction Models for Computational Fluid Dynamics
+AU  - Yu, Hai Peng
+AU  - Engel, Sebastian
+AU  - Janiga, Gábor
+AU  - Thévenin, Dominique
+PY  - 2017
+JO  - Artificial Organs
+VL  - 41
+IS  - 7
+SP  - 603
+EP  - 621
+DO  - 10.1111/aor.12871
+UR  - https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/aor.12871
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Use of the FDA nozzle model to illustrate validation techniques in computational fluid dynamics (CFD) simulations
+AU  - Hariharan, Prasanna
+AU  - D’Souza, Gavin A.
+AU  - Horner, Marc
+AU  - Morrison, Tina M.
+AU  - Malinauskas, Richard A.
+AU  - Myers, Matthew R.
+PY  - 2017
+JO  - PLoS ONE
+VL  - 12
+IS  - 6
+SP  - e0178749
+EP  - e0178749
+DO  - 10.1371/journal.pone.0178749
+UR  - https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0178749&type=printable
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - High order finite element simulations for fluid dynamics validated by experimental data from the fda benchmark nozzle model
+AU  - Chabannes, Vincent
+AU  - Prud'Homme, Christophe
+AU  - Szopos, Marcela
+AU  - Tarabay, Ranine
+PY  - 2017
+JO  - arXiv
+DO  - 10.48550/arxiv.1701.02179
+UR  - https://arxiv.org/pdf/1701.02179
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - Flow design optimization of blood pumps considering hemolysis
+AU  - Yu, Hai Jun
+PY  - 2015
+JO  - Max Planck Digital Library
+DO  - 10.25673/4253
+UR  - https://pure.mpg.de/pubman/item/item_2548903_1/component/file_2548902/Dissertation_Hai.pdf
+KW  - NIWpaper
+ER  - 
+
+TY  - JOUR
+TI  - EVALUATION OF LAGRANGIAN AND EULERIAN APPROACHES FOR PREDICTION OF HEMOLYSIS IN BLOOD PUMPS
+AU  - Hong, S.
+AU  - Son, C.
+AU  - Kang, S.
+AU  - Hur, N.
+AU  - Kim, Wonjung
+AU  - Kang, S.H.
+PY  - 2015
+JO  - Journal of computational fluids engineering
+VL  - 20
+IS  - 3
+SP  - 79
+EP  - 86
+DO  - 10.6112/kscfe.2015.20.3.79
+UR  - https://koreascience.or.kr/article/JAKO201534851987986.pdf
+KW  - NIWpaper
+ER  - 

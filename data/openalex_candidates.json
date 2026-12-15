@@ -1,0 +1,443 @@
+[
+  {
+    "doi": "10.1111/aor.70190",
+    "year": 2026,
+    "title": "Large‐Eddy Simulation of the FDA Benchmark Blood Pump: Validation Against Experiments and Implications for Turbulent Flow Mechanisms",
+    "journal": "Artificial Organs",
+    "authors": "Xuanming Huang; Chi Ding; Yujie Sun; Shi‐Di Huang; Andrea Cioncolini; Damiano Padovani",
+    "cited_by": 1,
+    "oa_url": "https://arxiv.org/pdf/2604.15869"
+  },
+  {
+    "doi": "10.48550/arxiv.2601.19994",
+    "year": 2026,
+    "title": "A Practical Computational Hemolysis Model Incorporating Biophysical Properties of the Red Blood Cell Membrane",
+    "journal": "arXiv",
+    "authors": "Nico Dirkes; Marek Behr",
+    "cited_by": 1,
+    "oa_url": "https://arxiv.org/pdf/2601.19994"
+  },
+  {
+    "doi": "10.1007/978-3-032-09180-2_14",
+    "year": 2026,
+    "title": "Application of the ASME V&V 40 Standard to Computational Models of Trauma Devices",
+    "journal": "Springer eBooks",
+    "authors": "Dana J. Coombs; Bryan Fritz; Ellie S. Galliker; J.A. Steiner",
+    "cited_by": 1,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-09180-2_14.pdf"
+  },
+  {
+    "doi": "10.1007/978-3-032-09180-2_5",
+    "year": 2026,
+    "title": "An Overview of the ASME V&V 40-2018 Standard",
+    "journal": "Springer eBooks",
+    "authors": "Marc Horner",
+    "cited_by": 1,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-09180-2_5.pdf"
+  },
+  {
+    "doi": "10.1007/s13239-026-00862-w",
+    "year": 2026,
+    "title": "Comparative Evaluation of Power-Law and Viscoelastic Hemolysis Models in the FDA Nozzle Benchmark Geometry",
+    "journal": "Cardiovascular Engineering and Technology",
+    "authors": "Alberto Girelli; Giulia Giantesio; Adélia Sequeira; Tomáš Bodnár",
+    "cited_by": 0,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s13239-026-00862-w.pdf"
+  },
+  {
+    "doi": "10.1038/s41598-026-61510-w",
+    "year": 2026,
+    "title": "Robust optimization and stochastic simulation of a centrifugal blood pump under uncertain conditions",
+    "journal": "Scientific Reports",
+    "authors": "Mohamad Sadeq Karimi; Ramin Mohammadi; Mohammad Alihosseini",
+    "cited_by": 0,
+    "oa_url": "https://www.nature.com/articles/s41598-026-61510-w.pdf"
+  },
+  {
+    "doi": "10.1016/j.clinbiomech.2026.106970",
+    "year": 2026,
+    "title": "Comparative study of turbulence models for hemolysis prediction and hydraulic performance in centrifugal blood pumps",
+    "journal": "Clinical Biomechanics",
+    "authors": "Jaehyeon Song; Shehnaz Akhtar; Kwan Yong Lee; Sang-Wook Lee",
+    "cited_by": 0,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1007/978-3-032-09180-2_18",
+    "year": 2026,
+    "title": "Establishing the Credibility of Computational Models of Blood Pumps Through Verification, Validation, and Uncertainty Quantification",
+    "journal": "Springer eBooks",
+    "authors": "Mark S. Goodin; M. Ertan Taskin",
+    "cited_by": 0,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-09180-2_18.pdf"
+  },
+  {
+    "doi": "10.1016/j.jer.2026.01.006",
+    "year": 2026,
+    "title": "Comparative CFD analysis of flow direction in the FDA benchmark nozzle",
+    "journal": "Journal of Engineering Research",
+    "authors": "Mesude Avcı; Seda Kök Koca",
+    "cited_by": 0,
+    "oa_url": "https://www.sciencedirect.com/science/article/pii/S2307187726000064/pdf"
+  },
+  {
+    "doi": "10.7736/jkspe.025.134",
+    "year": 2026,
+    "title": "A Study on the Practical Application of ASME V&V 40 Standard for Computational Modeling and Simulation (CM&S) in Medical Devices",
+    "journal": "Journal of the Korean Society for Precision Engineering",
+    "authors": "J K Lee; Tae-Hee Lee; J K Lee; So Hee Kim; Hee Seon Heo; Dong Hyun Go",
+    "cited_by": 0,
+    "oa_url": "https://jkspe.or.kr/upload/pdf/JKSPE-025-134.pdf"
+  },
+  {
+    "doi": "10.1111/aor.15002",
+    "year": 2025,
+    "title": "Experimental Investigation of the Applicability of the Stress‐Based and Strain‐Based Hemolysis Models for Short‐Term Stress Peaks Typical for Rotary Blood Pumps",
+    "journal": "Artificial Organs",
+    "authors": "Michael Lommel; Vera Froese; Henri Wolff; Nico Dirkes; Katharina Vellguth; Marek Behr",
+    "cited_by": 6,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/aor.15002"
+  },
+  {
+    "doi": "10.1002/cnm.70040",
+    "year": 2025,
+    "title": "Toward Uncertainty‐Aware Hemolysis Modeling: A Universal Approach to Address Experimental Variance",
+    "journal": "International Journal for Numerical Methods in Biomedical Engineering",
+    "authors": "Christopher Blum; Ulrich Steinseifer; Michael Neidlin",
+    "cited_by": 6,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnm.70040"
+  },
+  {
+    "doi": "10.1007/s10439-025-03786-z",
+    "year": 2025,
+    "title": "Quantifying Experimental Variability in Shear-Induced Hemolysis to Support Uncertainty-Aware Hemolysis Models",
+    "journal": "Annals of Biomedical Engineering",
+    "authors": "Christopher Blum; Markus Mous; Ulrich Steinseifer; Johanna C. Clauser; Michael Neidlin",
+    "cited_by": 5,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10439-025-03786-z.pdf"
+  },
+  {
+    "doi": "10.1016/j.bioactmat.2025.09.009",
+    "year": 2025,
+    "title": "Hydrodynamic-derived centrifugal blood pump design for stable-low-flow-rate rate performance: from surface to structure",
+    "journal": "Bioactive Materials",
+    "authors": "Miaowen Jiang; Chao Yu; Yi‐Ming Huang; Xing Yu Zhao; Sheng Xu; Hongkang Zhang",
+    "cited_by": 4,
+    "oa_url": "https://doi.org/10.1016/j.bioactmat.2025.09.009"
+  },
+  {
+    "doi": "10.1007/s10439-025-03834-8",
+    "year": 2025,
+    "title": "Optimized FDA Blood Pump: A Case Study in System-Level Customized Ventricular Assist Device Designs",
+    "journal": "Annals of Biomedical Engineering",
+    "authors": "Canberk Yıldırım; Kağan Uçak; Ali Madayen; Tansu Gölcez; Hakan Ertürk; Özgür Uğraş Baran",
+    "cited_by": 3,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10439-025-03834-8.pdf"
+  },
+  {
+    "doi": "10.3390/fluids10090224",
+    "year": 2025,
+    "title": "CFD-Based Extensional Stress and Hemolysis Risk Evaluation in the U.S. Food and Drug Administration (FDA) Benchmark Nozzle Configurations",
+    "journal": "Fluids",
+    "authors": "Mesude Avcı",
+    "cited_by": 3,
+    "oa_url": "https://www.mdpi.com/2311-5521/10/9/224/pdf?version=1756283563"
+  },
+  {
+    "doi": "10.1007/s10439-025-03846-4",
+    "year": 2025,
+    "title": "Experimental Validation of Large Eddy Simulation as a Benchmark for Reynolds-Averaged Navier-Stokes Flow Modeling in a Magnetically Levitated Blood Pump",
+    "journal": "Annals of Biomedical Engineering",
+    "authors": "Jonas Abeken; Utku Gülan; Kai von Petersdorff-Campen; Vasileios Charitatos; Marianne Schmid Daners; Mirko Meboldt",
+    "cited_by": 1,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10439-025-03846-4.pdf"
+  },
+  {
+    "doi": "10.1016/j.ymeth.2024.03.003",
+    "year": 2024,
+    "title": "Establishing finite element model credibility of a pedicle screw system under compression-bending: An end-to-end example of the ASME V&V 40 standard",
+    "journal": "Methods",
+    "authors": "Srinidhi Nagaraja; Galyna Loughran; Andrew P. Baumann; Kumar Kartikeya; Marc Horner",
+    "cited_by": 22,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1038/s41598-024-57019-9",
+    "year": 2024,
+    "title": "Optimization of a centrifugal blood pump designed using an industrial method through experimental and numerical study",
+    "journal": "Scientific Reports",
+    "authors": "Kohyar Yazdanpanh-Ardakani; Hanieh Niroomand-Oscuii; Reza Sahebi-Kuzeh Kanan; Nasim Shokri",
+    "cited_by": 18,
+    "oa_url": "https://www.nature.com/articles/s41598-024-57019-9.pdf"
+  },
+  {
+    "doi": "10.1007/s10047-024-01468-6",
+    "year": 2024,
+    "title": "Computational fluid dynamics simulating of the FDA benchmark blood pump with different coefficient sets and scaler shear stress models used in the power-law hemolysis model",
+    "journal": "Journal of Artificial Organs",
+    "authors": "Ahmet Önder; Ömer İncebay; Rafet Yapıcı",
+    "cited_by": 9,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1201/9781003543480-48",
+    "year": 2024,
+    "title": "FDA Benchmark Medical Device Flow Models for CFD Validation",
+    "journal": "CRC Press eBooks",
+    "authors": "Richard A. Malinauskas; Prasanna Hariharan; Steven W. Day; Luke H. Herbertson; Martin R. Büsen; Ulrich Steinseifer",
+    "cited_by": 4,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1016/j.cmpb.2023.107727",
+    "year": 2023,
+    "title": "Credibility assessment of computational models according to ASME V&V40: Application to the Bologna Biomechanical Computed Tomography solution",
+    "journal": "Computer Methods and Programs in Biomedicine",
+    "authors": "Alessandra Aldieri; Cristina Curreli; Julia A. Szyszko; Antonino A. La Mattina; Marco Viceconti",
+    "cited_by": 59,
+    "oa_url": "https://doi.org/10.1016/j.cmpb.2023.107727"
+  },
+  {
+    "doi": "10.3390/mi14020406",
+    "year": 2023,
+    "title": "Optimization of a Screw Centrifugal Blood Pump Based on Random Forest and Multi-Objective Gray Wolf Optimization Algorithm",
+    "journal": "Micromachines",
+    "authors": "Teng Jing; Haoran Sun; Jianan Cheng; Ling Hui Zhou",
+    "cited_by": 20,
+    "oa_url": "https://www.mdpi.com/2072-666X/14/2/406/pdf?version=1676902125"
+  },
+  {
+    "doi": "10.3390/bioengineering10020274",
+    "year": 2023,
+    "title": "Influence of Inlet Boundary Conditions on the Prediction of Flow Field and Hemolysis in Blood Pumps Using Large-Eddy Simulation",
+    "journal": "Bioengineering",
+    "authors": "Wenjing Xiang; Jia‐Dong Huo; Wei‐Tao Wu; Peng Wu",
+    "cited_by": 12,
+    "oa_url": "https://www.mdpi.com/2306-5354/10/2/274/pdf?version=1676889776"
+  },
+  {
+    "doi": "10.3389/fphys.2023.1287207",
+    "year": 2023,
+    "title": "Resistance valves in circulatory loops have a significant impact on in vitro evaluation of blood damage caused by blood pumps: a computational study",
+    "journal": "Frontiers in Physiology",
+    "authors": "Peng Wu; Yuqiao Bai; Guanting Du; Liudi Zhang; Xiangyu Zhao",
+    "cited_by": 9,
+    "oa_url": "https://www.frontiersin.org/articles/10.3389/fphys.2023.1287207/pdf?isPublishedV2=False"
+  },
+  {
+    "doi": "10.21203/rs.3.rs-3705271/v1",
+    "year": 2023,
+    "title": "Investigation of turbulent flow field in maglev centrifugal blood pumps of CH-VAD and Heartmate III using large-eddy simulation",
+    "journal": "Research Square",
+    "authors": "Peng Wu; Wenjing Xiang; Kejia Zhang; Guanting Du",
+    "cited_by": 2,
+    "oa_url": "https://www.researchsquare.com/article/rs-3705271/latest.pdf"
+  },
+  {
+    "doi": "10.1007/s10439-022-03105-w",
+    "year": 2022,
+    "title": "Results of the Interlaboratory Computational Fluid Dynamics Study of the FDA Benchmark Blood Pump",
+    "journal": "Annals of Biomedical Engineering",
+    "authors": "Sailahari V. Ponnaluri; Prasanna Hariharan; Luke H. Herbertson; Keefe B. Manning; Richard A. Malinauskas; Brent A. Craven",
+    "cited_by": 29,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1007/s10237-022-01655-5",
+    "year": 2022,
+    "title": "Examining the universality of the hemolysis power law model from simulations of the FDA nozzle using calibrated model coefficients",
+    "journal": "Biomechanics and Modeling in Mechanobiology",
+    "authors": "Alberto Mantegazza; Nicolas A. Tobin; Keefe B. Manning; Brent A. Craven",
+    "cited_by": 24,
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10101913/pdf/nihms-1875844.pdf"
+  },
+  {
+    "doi": "10.1016/j.apm.2022.05.016",
+    "year": 2022,
+    "title": "Probabilistic CFD analysis on the flow field and performance of the FDA centrifugal blood pump",
+    "journal": "Applied Mathematical Modelling",
+    "authors": "Ramin Mohammadi; Mohamad Sadeq Karimi; Mehrdad Raisee; Mahkame Sharbatdar",
+    "cited_by": 22,
+    "oa_url": "https://doi.org/10.1016/j.apm.2022.05.016"
+  },
+  {
+    "doi": "10.1007/s10237-022-01653-7",
+    "year": 2022,
+    "title": "Flow simulation-based particle swarm optimization for developing improved hemolysis models",
+    "journal": "Biomechanics and Modeling in Mechanobiology",
+    "authors": "Benjamin Torner; D. Frank; Sven Grundmann; Frank–Hendrik Wurm",
+    "cited_by": 17,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s10237-022-01653-7.pdf"
+  },
+  {
+    "doi": "10.1097/01.mat.0000840776.68172.99",
+    "year": 2022,
+    "title": "Comparison of Interlaboratory CFD Simulations of the FDA Benchmark Blood Pump Model",
+    "journal": "ASAIO Journal",
+    "authors": "Sailahari V. Ponnaluri; Prasanna Hariharan; Luke H. Herbertson; Richard A. Malinauskas; Keefe B. Manning; Brent A. Craven",
+    "cited_by": 4,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1186/s12967-020-02599-z",
+    "year": 2021,
+    "title": "Hemolysis at low blood flow rates: in-vitro and in-silico evaluation of a centrifugal blood pump",
+    "journal": "Journal of Translational Medicine",
+    "authors": "Malte Schöps; Sascha Groß‐Hardt; Thomas Schmitz‐Rode; Ulrich Steinseifer; Daniel Brodie; Johanna C. Clauser",
+    "cited_by": 103,
+    "oa_url": "https://translational-medicine.biomedcentral.com/track/pdf/10.1186/s12967-020-02599-z"
+  },
+  {
+    "doi": "10.1016/j.xphs.2021.01.016",
+    "year": 2021,
+    "title": "Verification and Validation of Computational Models Used in Biopharmaceutical Manufacturing: Potential Application of the ASME Verification and Validation 40 Standard and FDA Proposed AI/ML Model Life Cycle Management Framework",
+    "journal": "Journal of Pharmaceutical Sciences",
+    "authors": "Gautier Bideault; Anthony Scaccia; Thomas Zahel; Robert W. Landertinger; Chathuri Daluwatte",
+    "cited_by": 27,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1007/s10237-021-01482-0",
+    "year": 2021,
+    "title": "Stochastic simulation of the FDA centrifugal blood pump benchmark",
+    "journal": "Biomechanics and Modeling in Mechanobiology",
+    "authors": "Mohamad Sadeq Karimi; Pooya Razzaghi; Mehrdad Raisee; Patrick Hendrick; Ahmad Nourbakhsh",
+    "cited_by": 18,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1007/s42452-021-04142-1",
+    "year": 2021,
+    "title": "Numerical investigation of volute tongue design on hemodynamic characteristics and hemolysis of the centrifugal blood pump",
+    "journal": "SN Applied Sciences",
+    "authors": "İbrahim Başar Aka; Çağlar Öztürk; İsmail Lazoğlu",
+    "cited_by": 14,
+    "oa_url": "https://link.springer.com/content/pdf/10.1007/s42452-021-04142-1.pdf"
+  },
+  {
+    "doi": "10.1111/aor.13643",
+    "year": 2020,
+    "title": "Computational modeling of the Food and Drug Administration’s benchmark centrifugal blood pump",
+    "journal": "Artificial Organs",
+    "authors": "Bryan C. Good; Keefe B. Manning",
+    "cited_by": 44,
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7308203/pdf/nihms-1069373.pdf"
+  },
+  {
+    "doi": "10.1097/mat.0000000000000996",
+    "year": 2019,
+    "title": "Assessing Computational Model Credibility Using a Risk-Based Framework: Application to Hemolysis in Centrifugal Blood Pumps",
+    "journal": "ASAIO Journal",
+    "authors": "Tina M. Morrison; Prasanna Hariharan; Chloe M. Funkhouser; Payman Afshari; Mark S. Goodin; Marc Horner",
+    "cited_by": 83,
+    "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493688/pdf/mat-65-349.pdf"
+  },
+  {
+    "doi": "10.1002/cnm.3228",
+    "year": 2019,
+    "title": "Modern discontinuous Galerkin methods for the simulation of transitional and turbulent flows in biomedical engineering: A comprehensive LES study of the FDA benchmark nozzle model",
+    "journal": "International Journal for Numerical Methods in Biomedical Engineering",
+    "authors": "Niklas Fehn; Wolfgang A. Wall; Martin Kronbichler",
+    "cited_by": 24,
+    "oa_url": "https://arxiv.org/pdf/1811.06752"
+  },
+  {
+    "doi": "10.5755/j01.mech.25.4.20105",
+    "year": 2019,
+    "title": "A Hybrid RANS-LES Computational Fluid Dynamics Simulation of an FDA Medical device benchmark",
+    "journal": "Mechanika",
+    "authors": "Primož Drešar; Jožef Duhovnik",
+    "cited_by": 5,
+    "oa_url": "https://mechanika.ktu.lt/index.php/Mech/article/download/20105/12722"
+  },
+  {
+    "doi": "10.18297/etd/3284",
+    "year": 2019,
+    "title": "Improving flow-induced hemolysis prediction models.",
+    "journal": "ThinkIR: The University of Louisville's Institutional Repository (University of Louisville)",
+    "authors": "Mohammad Mohaghegh Faghih",
+    "cited_by": 0,
+    "oa_url": "https://ir.library.louisville.edu/cgi/viewcontent.cgi?article=4466&context=etd"
+  },
+  {
+    "doi": "10.3389/fmed.2018.00241",
+    "year": 2018,
+    "title": "Advancing Regulatory Science With Computational Modeling for Medical Devices at the FDA's Office of Science and Engineering Laboratories",
+    "journal": "Frontiers in Medicine",
+    "authors": "Tina M. Morrison; Pras Pathmanathan; Mariam Adwan; Edward Margerrison",
+    "cited_by": 231,
+    "oa_url": "https://www.frontiersin.org/articles/10.3389/fmed.2018.00241/pdf"
+  },
+  {
+    "doi": "10.1002/cnm.3150",
+    "year": 2018,
+    "title": "The FDA nozzle benchmark: “In theory there is no difference between theory and practice, but in practice there is”",
+    "journal": "International Journal for Numerical Methods in Biomedical Engineering",
+    "authors": "Aslak Wigdahl Bergersen; Mikael Mortensen; Kristian Valen‐Sendstad",
+    "cited_by": 43,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnm.3150"
+  },
+  {
+    "doi": "10.1097/mat.0000000000000499",
+    "year": 2017,
+    "title": "FDA Benchmark Medical Device Flow Models for CFD Validation",
+    "journal": "ASAIO Journal",
+    "authors": "Richard A. Malinauskas; Prasanna Hariharan; Steven W. Day; Luke H. Herbertson; Martin R. Büsen; Ulrich Steinseifer",
+    "cited_by": 171,
+    "oa_url": ""
+  },
+  {
+    "doi": "10.1111/aor.12871",
+    "year": 2017,
+    "title": "A Review of Hemolysis Prediction Models for Computational Fluid Dynamics",
+    "journal": "Artificial Organs",
+    "authors": "Hai Peng Yu; Sebastian Engel; Gábor Janiga; Dominique Thévenin",
+    "cited_by": 145,
+    "oa_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/aor.12871"
+  },
+  {
+    "doi": "10.1371/journal.pone.0178749",
+    "year": 2017,
+    "title": "Use of the FDA nozzle model to illustrate validation techniques in computational fluid dynamics (CFD) simulations",
+    "journal": "PLoS ONE",
+    "authors": "Prasanna Hariharan; Gavin A. D’Souza; Marc Horner; Tina M. Morrison; Richard A. Malinauskas; Matthew R. Myers",
+    "cited_by": 38,
+    "oa_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0178749&type=printable"
+  },
+  {
+    "doi": "10.48550/arxiv.1701.02179",
+    "year": 2017,
+    "title": "High order finite element simulations for fluid dynamics validated by experimental data from the fda benchmark nozzle model",
+    "journal": "arXiv",
+    "authors": "Vincent Chabannes; Christophe Prud'Homme; Marcela Szopos; Ranine Tarabay",
+    "cited_by": 10,
+    "oa_url": "https://arxiv.org/pdf/1701.02179"
+  },
+  {
+    "doi": "",
+    "year": 2017,
+    "title": "Simplified two-phase description for the non-Newtonian flow induced hemolysis in centrifugal blood systems",
+    "journal": "Digital Library of Theses and Dissertations  (Universidade de São Paulo)",
+    "authors": "Marcelo Mecchi Morales",
+    "cited_by": 0,
+    "oa_url": "https://teses.usp.br/teses/disponiveis/98/98131/tde-09012018-075451/publico/TeseMarceloMecchiMorales_Corrigida.pdf"
+  },
+  {
+    "doi": "10.25673/4253",
+    "year": 2015,
+    "title": "Flow design optimization of blood pumps considering hemolysis",
+    "journal": "Max Planck Digital Library",
+    "authors": "Hai Jun Yu",
+    "cited_by": 9,
+    "oa_url": "https://pure.mpg.de/pubman/item/item_2548903_1/component/file_2548902/Dissertation_Hai.pdf"
+  },
+  {
+    "doi": "10.6112/kscfe.2015.20.3.79",
+    "year": 2015,
+    "title": "EVALUATION OF LAGRANGIAN AND EULERIAN APPROACHES FOR PREDICTION OF HEMOLYSIS IN BLOOD PUMPS",
+    "journal": "Journal of computational fluids engineering",
+    "authors": "S. Hong; C. Son; S. Kang; N. Hur; Wonjung Kim; S.H. Kang",
+    "cited_by": 1,
+    "oa_url": "https://koreascience.or.kr/article/JAKO201534851987986.pdf"
+  }
+]

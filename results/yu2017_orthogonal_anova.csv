@@ -1,0 +1,6 @@
+Factor,SS_log10,Variance_Share_pct
+Formulation (Model A vs C vs D),49.124,54.0
+Power-Law Constants (HO vs ZT vs GW),27.424,30.2
+Scalar Stress Definition (sb vs sp vs svm),3.264,3.6
+Shear Rate Regime (250-1000 s^-1),8.358,9.2
+Interactions & Residual,2.722,3.0

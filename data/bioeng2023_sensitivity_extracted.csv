@@ -1,0 +1,8 @@
+study_id,condition,turbulence_model,time_integration,hemolysis_model,powerlaw_constants,scalar_stress_def,mesh_cells_M,inlet_bc,pressure_head_mmHg,HI_diff_pct,notes
+Bioeng2023_Grid_Coarse,C5 (6 L/min 3500 rpm),LES,Transient,E power law,GW+HO+TZ avg,EDS,8.26,28D Exp profile,274.63,-1.92,vs Fine 30.9M
+Bioeng2023_Grid_Middle,C5 (6 L/min 3500 rpm),LES,Transient,E power law,GW+HO+TZ avg,EDS,19.50,28D Exp profile,277.67,-0.54,vs Fine 30.9M
+Bioeng2023_Grid_Fine,C5 (6 L/min 3500 rpm),LES,Transient,E power law,GW+HO+TZ avg,EDS,30.90,28D Exp profile,278.69,0.00,Baseline
+Bioeng2023_BC_Case1,C5 (6 L/min 3500 rpm),LES,Transient,E power law,GW+HO+TZ avg,EDS,19.50,28D Exp profile,280.34,0.00,Baseline BC
+Bioeng2023_BC_Case2,C5 (6 L/min 3500 rpm),LES,Transient,E power law,GW+HO+TZ avg,EDS,19.50,28D Mass flow,277.67,-0.19,vs Case 1
+Bioeng2023_BC_Case3,C5 (6 L/min 3500 rpm),LES,Transient,E power law,GW+HO+TZ avg,EDS,19.50,3D Mass flow,276.75,-0.32,vs Case 1
+Bioeng2023_BC_Case4,C5 (6 L/min 3500 rpm),LES,Transient,E power law,GW+HO+TZ avg,EDS,19.50,3D Exp profile,280.01,-0.91,vs Case 1

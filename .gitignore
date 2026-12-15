@@ -1,0 +1,17 @@
+# Copyrighted third-party PDFs and nested external repos
+data/literature/
+data/fda_benchmarks/
+
+# Unrelated aneurysm project files in this workspace
+data/aneurysm_cfd_2015/
+results/aneurysm_2015/
+submission_CVET_Aneurysm/
+scripts/*aneurysm*
+
+# Scratch, cache, and OS artifacts
+scratch_*
+__pycache__/
+*.pyc
+~$*
+.DS_Store
+Thumbs.db

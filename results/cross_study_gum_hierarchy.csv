@@ -1,0 +1,12 @@
+Tier,Source,Category,u_log10_decades,GUM_95x_Factor,Study
+Tier A: Multi-Factor,All-Factor Blind Spread (Ponnaluri 2023 fHb),Multi-Factor,1.332,460.4,Ponnaluri 2023
+Tier A: Multi-Factor,Hemolysis Module Combined (Yu 2017),Multi-Factor,1.066,135.5,Yu 2017
+Tier A: Multi-Factor,Inter-Lab Spread Using RIH (Ponnaluri 2023),Multi-Factor,0.35,5.0,Ponnaluri 2023
+Tier B: Single-Factor,Hemolysis Formulation Only (Yu 2017 A/C/D),Single: Model Form,0.976,89.6,Yu 2017
+Tier B: Single-Factor,"Power-Law Constants Only (HO/ZT/GW, Yu 2017)",Single: Constants,0.746,31.0,Yu 2017
+Tier B: Single-Factor,Scalar Stress Definition Only (Yu 2017 σb/σp/σvm),Single: Scalar Stress,0.249,3.15,Yu 2017
+Tier B: Single-Factor,Physical & Operational Inputs (Karimi 2021),Single: Physical,0.169,2.18,Karimi 2021
+Tier B: Single-Factor,Physical & Viscosity Inputs via PIV MC (This Study),Single: Physical,0.144,1.94,This Study
+Tier B: Single-Factor,RANS Mesh Discretization GCI (Good & Manning 2020),Single: Numerical,0.021,1.1,Good & Manning 2020
+Tier B: Single-Factor,LES Mesh Resolution (Xiang 2023),Single: Numerical,0.0083,1.04,Xiang 2023
+Tier B: Single-Factor,Inlet Boundary Conditions (Xiang 2023),Single: Numerical,0.0039,1.02,Xiang 2023
