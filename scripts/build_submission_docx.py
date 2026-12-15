@@ -171,6 +171,9 @@ doc.add_paragraph(
 doc.add_paragraph(
     "We propagated N_MC = 10,000 Monte Carlo draws (fixed random seed) through the quantile-averaged power-law source rate Φ_c = (1/100) Σ_q C · (μ · ξ_PIV,c · γ̇_c,q)^α · t_bar,c^β under three regimes. Regime A sampled HO [13], ZT [14], or GW [15] with equal discrete probability (1/3 each) plus within-set calibration jitter (lognormal σ_lnC = 0.20 on C; normal 3% CV on α and 5% CV on β) to represent heterogeneous species and constant choices. It also varied porcine blood viscosity μ ~ N(4.06, 0.58²) cP (truncated to [2.0, 7.0] cP) [7], flow jitter ξ_Q, and condition-specific PIV gradient noise ξ_PIV,c ~ N(1.0, σ_rel,c²) (median relative SD 5.4%–9.4%, truncated to [0.5, 1.8]). Regime B locked porcine HO constants (C = 1.8 × 10⁻⁸, α = 1.991, β = 0.765 [13]) with identical physical and PIV noise. Regime C computed RIH_MC = Φ(C_i)/Φ(C_5) across paired draws sharing μ, ξ_Q, and (C, α, β) between C_i and C_5, while drawing PIV noise ξ_PIV,c independently per condition."
 )
+doc.add_paragraph(
+    "AI-Assisted Tool Disclosure: During manuscript preparation, the author used a large language model tool (Gemini, Google) to assist with Python script structuring and English language editing. The tool did not determine the study design, key arguments, or scientific conclusions. The author independently verified all digitized data, executed and audited all analysis scripts against the source publications and FDA datasets, checked every citation and calculation, and takes full responsibility for the content and integrity of the manuscript."
+)
 
 # Section 3
 add_heading(doc, "3. Results", level=1)
@@ -429,6 +432,9 @@ tp.add_paragraph(
     "Author Contributions: [Your Initials]: Concept and design, data collection and extraction, statistics and Monte Carlo propagation, data analysis and interpretation, drafting article, critical revision of article, and approval of article."
 )
 tp.add_paragraph("Conflict of Interest: The author declares no conflict of interest.")
+tp.add_paragraph(
+    "AI-Assisted Tool Disclosure: During manuscript preparation, the author used Gemini (Google) for Python script structuring and English language editing. The tool did not determine the key arguments or conclusions; the author independently verified all data, calculations, and citations against the primary sources and takes full responsibility for the work."
+)
 tp.add_paragraph(
     "Data Availability Statement: All benchmark experimental and interlaboratory datasets analyzed in this study are publicly available through the U.S. FDA Office of Science and Engineering Laboratories (OSEL) repository (https://github.com/OSEL-DAM/CFD-and-Blood-Damage-Benchmarks) and the open-source companion repository (https://github.com/destinYU006/fda-pump-hemolysis-uq-vv40)."
 )
