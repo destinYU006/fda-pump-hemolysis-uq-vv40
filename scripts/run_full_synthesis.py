@@ -165,6 +165,12 @@ axes[0].set_xticklabels(labels, fontsize=8.5)
 axes[0].set_ylabel(r"$\log_{10}(\mathrm{fHb}_{\mathrm{CFD}} / \mathrm{fHb}_{\mathrm{Exp}})$  [decades]")
 axes[0].set_title("(a) Interlaboratory Bias Across Modeling Choices\n(Same Turbulence Model k-ω SST Spans >2 Decades)")
 axes[0].legend(fontsize=8.5, loc="upper left")
+axes[0].text(
+    0.98, 0.04,
+    "Abbreviations:\nE-PL / L-PL: Eulerian / Lagrangian power law\nS / T: Steady / Transient; S-A: Spalart–Allmaras\nRealiz. k-ε: Realizable k-ε",
+    transform=axes[0].transAxes, ha="right", va="bottom", fontsize=7.3,
+    bbox=dict(boxstyle="round,pad=0.3", facecolor="white", edgecolor="#bbbbbb", alpha=0.90),
+)
 axes[0].grid(axis="y", linestyle=":", alpha=0.5)
 
 metrics = ["Absolute fHb\n(6 Labs, N=29)", "Relative RIH1\n(Same 6 Labs, N=29)", "Relative RIH2\n(MIH/MIH5, N=25)"]
@@ -216,8 +222,23 @@ for ax, mname, title, is_log in [
     ax.set_title(title)
     ax.grid(True, linestyle=":", alpha=0.5)
 
-# Place shared legend cleanly above the 3 panels so no data points (e.g. P3s) are occluded
-handles, labels_leg = axes[2].get_legend_handles_labels()
+axes[1].text(
+    0.58, 0.96,
+    "Note: Only P1, P11, P23\nreported RIH1 in [10]\n(P2, P3s, P4 reported RIH2).",
+    transform=axes[1].transAxes, ha="center", va="top", fontsize=7.5,
+    bbox=dict(boxstyle="round,pad=0.3", facecolor="white", edgecolor="#bbbbbb", alpha=0.90),
+)
+
+# Place shared legend cleanly above the 3 panels across all 3 subplots so every curve appears
+leg_dict = {}
+for ax in axes:
+    h_list, l_list = ax.get_legend_handles_labels()
+    for h, l in zip(h_list, l_list):
+        if l not in leg_dict:
+            leg_dict[l] = h
+order_pref = ["Experiments", "P1", "P2", "P3s", "P4", "P5", "P11", "P14", "P23"]
+handles = [leg_dict[k] for k in order_pref if k in leg_dict]
+labels_leg = [k for k in order_pref if k in leg_dict]
 fig.legend(handles, labels_leg, loc="upper center", ncol=9, fontsize=8.5, frameon=True, bbox_to_anchor=(0.5, 0.99))
 plt.tight_layout(rect=[0, 0, 1, 0.90])
 plt.savefig("results/fig2_condition_profiles_fhb_vs_rih.png", dpi=220)
@@ -244,7 +265,7 @@ for bar, val in zip(bars_a, f_vals):
 axes[0].set_xticks(range(len(f_labels)))
 axes[0].set_xticklabels(f_labels, fontsize=8.5)
 axes[0].set_ylabel("Share of Total Variance in log10(CFD/Exp) [%]")
-axes[0].set_title("(a) Exact 3-Way ANOVA Variance Decomposition\n(Yu et al., 2017 Balanced 3×3×3 Factorial, N=81)")
+axes[0].set_title("(a) Exact 4-Way ANOVA Variance Decomposition\n(Yu et al., 2017 Balanced 3×3×3×3 Factorial, N=81)")
 axes[0].set_ylim(0, max(f_vals) * 1.18)
 axes[0].grid(axis="y", linestyle=":", alpha=0.5)
 
@@ -269,14 +290,14 @@ for bar, val, fac in zip(bars_b, h_plot["u_log10_decades"], h_plot["GUM_95x_Fact
 
 split_y = len(tier_b) - 0.5
 axes[1].axhline(split_y, color="black", linestyle="--", linewidth=1.2)
-axes[1].text(1.78, split_y + 1.15, "Tier A: Multi-Factor Benchmarks", ha="right", va="center", fontsize=8.5, fontweight="bold", color="#343a40", bbox=dict(boxstyle="round,pad=0.25", facecolor="#f0f0f0", edgecolor="#343a40", alpha=0.85))
-axes[1].text(1.78, 2.0, "Tier B: Single-Factor /\nInput-Group Sensitivities", ha="right", va="center", fontsize=8.5, fontweight="bold", color="#2c5e3b", bbox=dict(boxstyle="round,pad=0.3", facecolor="#f4f9f4", edgecolor="#2c5e3b", alpha=0.85))
+axes[1].text(1.98, split_y + 0.50, "Tier A: Multi-Factor Benchmarks", ha="right", va="center", fontsize=8.5, fontweight="bold", color="#343a40", bbox=dict(boxstyle="round,pad=0.25", facecolor="#f0f0f0", edgecolor="#343a40", alpha=0.85))
+axes[1].text(1.98, 2.0, "Tier B: Single-Factor /\nInput-Group Sensitivities", ha="right", va="center", fontsize=8.5, fontweight="bold", color="#2c5e3b", bbox=dict(boxstyle="round,pad=0.3", facecolor="#f4f9f4", edgecolor="#2c5e3b", alpha=0.85))
 
 axes[1].set_yticks(y_pos)
 axes[1].set_yticklabels(h_plot["Source"], fontsize=8.0)
 axes[1].set_xlabel(r"GUM Standard Uncertainty $u_{\log_{10}}$ [decades]")
 axes[1].set_title("(b) Two-Tier GUM Uncertainty Hierarchy\n(Multi-Factor Benchmarks vs. Controlled Sensitivities)")
-axes[1].set_xlim(0, 1.80)
+axes[1].set_xlim(0, 2.05)
 axes[1].grid(axis="x", linestyle=":", alpha=0.5)
 
 plt.tight_layout()

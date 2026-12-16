@@ -54,6 +54,12 @@ for idx, (b, v, eh) in enumerate(zip(bars, vals, err_high)):
 
 axes[0].axvline(2.5, color="black", linestyle="--", linewidth=1.0, alpha=0.6)
 axes[0].text(1.0, 265, "FDA Nozzle\n(Experimental)", ha="center", fontsize=9, fontweight="bold", color="#555555")
+axes[0].text(
+    1.0, 185,
+    "Note (Bars 1–3, ref. [7]):\n• Bar 1: only range reported\n• Bars 2–3: single pooled CVs\n  (no multi-condition range)",
+    ha="center", va="center", fontsize=7.3, color="#333333",
+    bbox=dict(boxstyle="round,pad=0.3", facecolor="#f8f9fa", edgecolor="#bbbbbb", alpha=0.92),
+)
 axes[0].text(4.0, 265, "FDA Blood Pump\n(Inter-Lab CFD)", ha="center", fontsize=9, fontweight="bold", color="#222222")
 axes[0].set_xticks(range(len(cats)))
 axes[0].set_xticklabels(cats, fontsize=8)
