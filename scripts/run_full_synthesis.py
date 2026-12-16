@@ -97,6 +97,15 @@ u_yu_form = pure_single_factor_u(ydf, "model", ["params", "stress", "shear_rate"
 u_yu_const = pure_single_factor_u(ydf, "params", ["model", "stress", "shear_rate"])
 u_yu_stress = pure_single_factor_u(ydf, "stress", ["model", "params", "shear_rate"])
 
+# 6-lab RIH1 computed directly from digitized fHb(Ci)/fHb(C5) across all 6 fHb-reporting labs
+fhb_piv = fhb_cfd.pivot(index="condition", columns="source", values="value")
+rih1_6 = fhb_piv.div(fhb_piv.loc[5], axis=1)
+rih1_6_long = rih1_6.drop(index=5).reset_index().melt(id_vars="condition", var_name="source", value_name="value").dropna()
+rih1_exp_map = (exp[exp["metric"] == "fHb"].set_index("condition")["value"] / exp[(exp["metric"] == "fHb") & (exp["condition"] == 5)]["value"].iloc[0]).to_dict()
+rih1_6_long["exp_val"] = rih1_6_long["condition"].map(rih1_exp_map)
+rih1_6_long["log10_err"] = np.log10(rih1_6_long["value"] / rih1_6_long["exp_val"])
+u_rih_6 = float(rih1_6_long["log10_err"].std(ddof=1))
+
 rih_all = cfd[(cfd["metric"].isin(["RIH1", "RIH2"])) & (cfd["condition"] != 5)].copy()
 rih_exp_map = exp[exp["metric"].isin(["RIH1", "RIH2"])].set_index(["metric", "condition"])["value"].to_dict()
 rih_all["exp_val"] = [rih_exp_map[(m, c)] for m, c in zip(rih_all["metric"], rih_all["condition"])]
@@ -114,15 +123,16 @@ hierarchy = [
     {"Tier": "Tier A: Multi-Factor", "Source": "All-Factor Blind Spread (Ponnaluri 2023 fHb)", "Category": "Multi-Factor", "u_log10_decades": round(fhb_cfd["log10_ratio"].std(ddof=1), 3), "GUM_95x_Factor": round(10**(2*fhb_cfd["log10_ratio"].std(ddof=1)), 1), "Study": "Ponnaluri 2023"},
     {"Tier": "Tier A: Multi-Factor", "Source": "Hemolysis Module Combined (Yu 2017)", "Category": "Multi-Factor", "u_log10_decades": round(ydf["log10_err"].std(ddof=1), 3), "GUM_95x_Factor": round(10**(2*ydf["log10_err"].std(ddof=1)), 1), "Study": "Yu 2017"},
     {"Tier": "Tier A: Multi-Factor", "Source": "Inter-Lab Spread Using RIH (Ponnaluri 2023)", "Category": "Multi-Factor", "u_log10_decades": round(u_rih, 3), "GUM_95x_Factor": round(10**(2*u_rih), 2), "Study": "Ponnaluri 2023"},
-    # Tier B: Single-Factor Controlled Sensitivities (All else held constant)
+    # Tier B: Single-Factor / Input-Group Controlled Sensitivities
     {"Tier": "Tier B: Single-Factor", "Source": "Hemolysis Formulation Only (Yu 2017 A/C/D)", "Category": "Single: Model Form", "u_log10_decades": round(u_yu_form, 3), "GUM_95x_Factor": round(10**(2*u_yu_form), 1), "Study": "Yu 2017"},
     {"Tier": "Tier B: Single-Factor", "Source": "Power-Law Constants Only (HO/ZT/GW, Yu 2017)", "Category": "Single: Constants", "u_log10_decades": round(u_yu_const, 3), "GUM_95x_Factor": round(10**(2*u_yu_const), 1), "Study": "Yu 2017"},
     {"Tier": "Tier B: Single-Factor", "Source": "Scalar Stress Definition Only (Yu 2017 σb/σp/σvm)", "Category": "Single: Scalar Stress", "u_log10_decades": round(u_yu_stress, 3), "GUM_95x_Factor": round(10**(2*u_yu_stress), 2), "Study": "Yu 2017"},
-    {"Tier": "Tier B: Single-Factor", "Source": "Physical & Operational Inputs (Karimi 2021)", "Category": "Single: Physical", "u_log10_decades": round(cov_to_ulog10(0.405), 3), "GUM_95x_Factor": round(10**(2*cov_to_ulog10(0.405)), 2), "Study": "Karimi 2021"},
-    {"Tier": "Tier B: Single-Factor", "Source": "Physical & Viscosity Inputs via PIV MC (This Study)", "Category": "Single: Physical", "u_log10_decades": round(piv_mc_u, 3), "GUM_95x_Factor": round(10**(2*piv_mc_u), 2), "Study": "This Study"},
-    {"Tier": "Tier B: Single-Factor", "Source": "RANS Mesh Discretization GCI (Good & Manning 2020)", "Category": "Single: Numerical", "u_log10_decades": round(np.log10(1.103) / 2.0, 3), "GUM_95x_Factor": 1.10, "Study": "Good & Manning 2020"},
+    {"Tier": "Tier B: Single-Factor", "Source": "Porcine Constant + Flow Inputs (Mohammadi 2022)", "Category": "Single: Physical", "u_log10_decades": 0.193, "GUM_95x_Factor": 2.43, "Study": "Mohammadi 2022"},
+    {"Tier": "Tier B: Single-Factor", "Source": "5 Physical/Operational Inputs (Karimi 2021)", "Category": "Single: Physical", "u_log10_decades": round(cov_to_ulog10(0.405), 3), "GUM_95x_Factor": round(10**(2*cov_to_ulog10(0.405)), 2), "Study": "Karimi 2021"},
+    {"Tier": "Tier B: Single-Factor", "Source": "Viscosity, Flow & PIV Noise (This Study)", "Category": "Single: Physical", "u_log10_decades": round(piv_mc_u, 3), "GUM_95x_Factor": round(10**(2*piv_mc_u), 2), "Study": "This Study"},
+    {"Tier": "Tier B: Single-Factor", "Source": "RANS Global NIH Mesh GCI (Good & Manning 2020)", "Category": "Single: Numerical", "u_log10_decades": round(np.log10(1.103) / 2.0, 3), "GUM_95x_Factor": 1.10, "Study": "Good & Manning 2020"},
     {"Tier": "Tier B: Single-Factor", "Source": "LES Mesh Resolution (Xiang 2023)", "Category": "Single: Numerical", "u_log10_decades": round(np.log10(1.0192), 4), "GUM_95x_Factor": 1.04, "Study": "Xiang 2023"},
-    {"Tier": "Tier B: Single-Factor", "Source": "Inlet Boundary Conditions (Xiang 2023)", "Category": "Single: Numerical", "u_log10_decades": round(np.log10(1.0091), 4), "GUM_95x_Factor": 1.02, "Study": "Xiang 2023"},
+    {"Tier": "Tier B: Single-Factor", "Source": "C5 Inlet Boundary Conditions (Xiang 2023)", "Category": "Single: Numerical", "u_log10_decades": round(np.log10(1.0091), 4), "GUM_95x_Factor": 1.02, "Study": "Xiang 2023"},
 ]
 
 hier_df = pd.DataFrame(hierarchy)
@@ -157,12 +167,12 @@ axes[0].set_title("(a) Interlaboratory Bias Across Modeling Choices\n(Same Turbu
 axes[0].legend(fontsize=8.5, loc="upper left")
 axes[0].grid(axis="y", linestyle=":", alpha=0.5)
 
-metrics = ["Absolute fHb\n(Includes Empirical C)", "Relative RIH1\n(fHb / fHb5)", "Relative RIH2\n(MIH / MIH5)"]
-mean_cvs = []
-for metric_name in ["fHb", "RIH1", "RIH2"]:
-    sub = cfd[(cfd["metric"] == metric_name) & (cfd["condition"] != 5)]
-    cvs = [g["value"].std(ddof=1) / g["value"].mean() * 100.0 for _, g in sub.groupby("condition")]
-    mean_cvs.append(np.mean(cvs))
+metrics = ["Absolute fHb\n(6 Labs, N=29)", "Relative RIH1\n(Same 6 Labs, N=29)", "Relative RIH2\n(MIH/MIH5, N=25)"]
+mean_cvs = [
+    np.mean([g["value"].std(ddof=1) / g["value"].mean() * 100.0 for _, g in cfd[(cfd["metric"] == "fHb") & (cfd["condition"] != 5)].groupby("condition")]),
+    np.mean([g["value"].std(ddof=1) / g["value"].mean() * 100.0 for _, g in rih1_6_long.groupby("condition")]),
+    np.mean([g["value"].std(ddof=1) / g["value"].mean() * 100.0 for _, g in cfd[(cfd["metric"] == "RIH2") & (cfd["condition"] != 5)].groupby("condition")]),
+]
 
 bars = axes[1].bar(metrics, mean_cvs, color=["#d9534f", "#5bc0de", "#5cb85c"], edgecolor="black", width=0.55)
 for bar, val in zip(bars, mean_cvs):
@@ -178,7 +188,7 @@ plt.close()
 # ==============================================================================
 # FIGURE 2: Condition-by-Condition Profiles (fHb log scale vs RIH1/RIH2)
 # ==============================================================================
-fig, axes = plt.subplots(1, 3, figsize=(15, 4.6))
+fig, axes = plt.subplots(1, 3, figsize=(15.5, 5.2))
 markers = {"Experiments": "s", "P1": "o", "P2": "^", "P3s": "D", "P4": "v", "P11": "P", "P23": "X", "P5": "*", "P14": "<"}
 cmap = {"Experiments": "black", "P1": "#005fff", "P2": "#38b4d4", "P3s": "#00b752", "P4": "#d4af00", "P5": "#ed7d2f", "P11": "#e81322", "P14": "#dc57dc", "P23": "#b1006a"}
 
@@ -205,9 +215,11 @@ for ax, mname, title, is_log in [
     ax.set_xlabel("FDA Pump Operating Condition")
     ax.set_title(title)
     ax.grid(True, linestyle=":", alpha=0.5)
-    ax.legend(fontsize=7.5, ncol=2, loc="best")
 
-plt.tight_layout()
+# Place shared legend cleanly above the 3 panels so no data points (e.g. P3s) are occluded
+handles, labels_leg = axes[2].get_legend_handles_labels()
+fig.legend(handles, labels_leg, loc="upper center", ncol=9, fontsize=8.5, frameon=True, bbox_to_anchor=(0.5, 0.99))
+plt.tight_layout(rect=[0, 0, 1, 0.90])
 plt.savefig("results/fig2_condition_profiles_fhb_vs_rih.png", dpi=220)
 plt.close()
 
@@ -257,13 +269,13 @@ for bar, val, fac in zip(bars_b, h_plot["u_log10_decades"], h_plot["GUM_95x_Fact
 
 split_y = len(tier_b) - 0.5
 axes[1].axhline(split_y, color="black", linestyle="--", linewidth=1.2)
-axes[1].text(1.76, split_y + 0.15, "Tier A: Multi-Factor Benchmarks", ha="right", va="bottom", fontsize=8.5, fontweight="bold", color="#343a40")
-axes[1].text(1.76, 1.8, "Tier B: Single-Factor\n(All Else Held Constant)", ha="right", va="center", fontsize=8.5, fontweight="bold", color="#2c5e3b", bbox=dict(boxstyle="round,pad=0.3", facecolor="#f4f9f4", edgecolor="#2c5e3b", alpha=0.85))
+axes[1].text(1.78, split_y + 1.15, "Tier A: Multi-Factor Benchmarks", ha="right", va="center", fontsize=8.5, fontweight="bold", color="#343a40", bbox=dict(boxstyle="round,pad=0.25", facecolor="#f0f0f0", edgecolor="#343a40", alpha=0.85))
+axes[1].text(1.78, 2.0, "Tier B: Single-Factor /\nInput-Group Sensitivities", ha="right", va="center", fontsize=8.5, fontweight="bold", color="#2c5e3b", bbox=dict(boxstyle="round,pad=0.3", facecolor="#f4f9f4", edgecolor="#2c5e3b", alpha=0.85))
 
 axes[1].set_yticks(y_pos)
-axes[1].set_yticklabels(h_plot["Source"], fontsize=8.2)
+axes[1].set_yticklabels(h_plot["Source"], fontsize=8.0)
 axes[1].set_xlabel(r"GUM Standard Uncertainty $u_{\log_{10}}$ [decades]")
-axes[1].set_title("(b) Two-Tier GUM Uncertainty Hierarchy\n(Multi-Factor Benchmarks vs. Pure Single-Factor Sensitivities)")
+axes[1].set_title("(b) Two-Tier GUM Uncertainty Hierarchy\n(Multi-Factor Benchmarks vs. Controlled Sensitivities)")
 axes[1].set_xlim(0, 1.80)
 axes[1].grid(axis="x", linestyle=":", alpha=0.5)
 
