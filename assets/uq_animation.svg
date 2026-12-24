@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 295" width="100%" height="295" role="img" aria-label="Animated Comparison of GUM Standard Uncertainty Sources">
+  <rect width="1000" height="295" rx="12" fill="#f8fafc" stroke="#dbe4ee" stroke-width="1.5"/>
+
+  <text x="28" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a">
+    GUM Standard Uncertainty Hierarchy (u_log10 in decades | 35–250× Gap: Constitutive vs. Mesh/BC)
+  </text>
+
+  <!-- Gridlines (scale: x=330 is 0.0, width 520 = 1.40 dec -> 371.4 px per decade) -->
+  <line x1="330" y1="54" x2="330" y2="258" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="516" y1="54" x2="516" y2="258" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+  <line x1="701" y1="54" x2="701" y2="258" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+  <text x="330" y="275" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#64748b">0.0</text>
+  <text x="516" y="275" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#64748b">0.5 dec</text>
+  <text x="701" y="275" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#64748b">1.0 dec</text>
+  <text x="887" y="275" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#64748b">1.5 dec</text>
+
+  <!-- Bar 1: Blind fHb 1.332 dec -> 494.7 px -->
+  <text x="318" y="77" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" text-anchor="end" fill="#1e293b" font-weight="600">All-Factor Blind fHb (Ponnaluri 2023)</text>
+  <rect x="330" y="61" width="495" height="22" rx="4" fill="#334155">
+    <animate attributeName="width" from="0" to="495" dur="1.1s" fill="freeze"/>
+  </rect>
+  <text x="833" y="77" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155" font-weight="700">1.332 dec (460.4×)</text>
+
+  <!-- Bar 2: Formulation 0.976 dec -> 362.5 px -->
+  <text x="318" y="109" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" text-anchor="end" fill="#1e293b" font-weight="600">Hemolysis Formulation Only (Yu 2017)</text>
+  <rect x="330" y="93" width="363" height="22" rx="4" fill="#2563eb">
+    <animate attributeName="width" from="0" to="363" dur="1.1s" fill="freeze"/>
+  </rect>
+  <text x="701" y="109" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#2563eb" font-weight="700">0.976 dec (89.6×)</text>
+
+  <!-- Bar 3: Constants 0.746 dec -> 277.1 px -->
+  <text x="318" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" text-anchor="end" fill="#1e293b" font-weight="600">Power-Law Constants Only (HO/ZT/GW)</text>
+  <rect x="330" y="125" width="277" height="22" rx="4" fill="#dc2626">
+    <animate attributeName="width" from="0" to="277" dur="1.1s" fill="freeze"/>
+  </rect>
+  <text x="615" y="141" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#dc2626" font-weight="700">0.746 dec (31.0×)</text>
+
+  <!-- Bar 4: RIH 0.350 dec -> 130.0 px -->
+  <text x="318" y="173" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" text-anchor="end" fill="#1e293b" font-weight="600">Inter-Lab Spread Using RIH (Ponnaluri)</text>
+  <rect x="330" y="157" width="130" height="22" rx="4" fill="#0d9488">
+    <animate attributeName="width" from="0" to="130" dur="1.1s" fill="freeze"/>
+  </rect>
+  <text x="468" y="173" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#0d9488" font-weight="700">0.350 dec (5.00×)</text>
+
+  <!-- Bar 5: PIV MC Locked HO 0.144 dec -> 53.5 px -->
+  <text x="318" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" text-anchor="end" fill="#1e293b" font-weight="600">Viscosity, Flow &amp; PIV Noise (This Study)</text>
+  <rect x="330" y="189" width="54" height="22" rx="4" fill="#d97706">
+    <animate attributeName="width" from="0" to="54" dur="1.1s" fill="freeze"/>
+  </rect>
+  <text x="392" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#d97706" font-weight="700">0.144 dec (1.94×)</text>
+
+  <!-- Bar 6: RANS GCI & C5 BC 0.021 / 0.0039 dec -->
+  <text x="318" y="237" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" text-anchor="end" fill="#1e293b" font-weight="600">RANS NIH Mesh GCI / C5 Inlet BC</text>
+  <rect x="330" y="221" width="9" height="22" rx="3" fill="#16a34a">
+    <animate attributeName="width" from="0" to="9" dur="1.1s" fill="freeze"/>
+  </rect>
+  <text x="347" y="237" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#16a34a" font-weight="700">0.021 / 0.0039 dec (1.10× / 1.02×)</text>
+</svg>
