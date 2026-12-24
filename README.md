@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1497124660.svg)](https://doi.org/10.5281/zenodo.25588274)
 <div align="center">
 
 [![English](https://img.shields.io/badge/Language-English-0b192c?style=for-the-badge)](README.md)
