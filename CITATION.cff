@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Uncertainty Quantification and ASME V&V 40 Credibility Assessment for FDA Blood Pump Hemolysis CFD: Deterministic Python Pipeline, Results and Manuscript"
+authors:
+  - family-names: Yu
+    given-names: Dengtao
+    orcid: "https://orcid.org/0009-0000-6647-8371"
+version: "1.0.0"
+date-released: 2026-12-24
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25588275
+keywords:
+  - hemolysis
+  - computational fluid dynamics
+  - uncertainty quantification
+  - blood pump
+  - V&V 40
